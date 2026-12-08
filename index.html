@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rupa</title>
+  <meta name="description" content="Personal website of Rupa">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav>
+      <a class="brand" href="#top">Rupa</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1>Hi, I'm Rupa.</h1>
+      <p class="tagline">[One line about what you do, e.g. "Designer and engineer based in ___."]</p>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>[A short bio, two or three sentences: who you are, what you care about, what you're working on now.]</p>
+    </section>
+
+    <section id="work">
+      <h2>Work</h2>
+      <ul class="timeline">
+        <li>
+          <span class="when">[Year – Present]</span>
+          <div><strong>[Role]</strong>, [Organization]<p>[One line on what you do there.]</p></div>
+        </li>
+        <li>
+          <span class="when">[Year – Year]</span>
+          <div><strong>[Role]</strong>, [Organization]<p>[One line on what you did there.]</p></div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>[Project name]</h3>
+          <p>[What it is and why it matters.]</p>
+          <a href="#">View project →</a>
+        </article>
+        <article class="card">
+          <h3>[Project name]</h3>
+          <p>[What it is and why it matters.]</p>
+          <a href="#">View project →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>The best way to reach me is by email.</p>
+      <ul class="links">
+        <li><a href="mailto:you@example.com">Email</a></li>
+        <li><a href="https://github.com/USERNAME">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/USERNAME">LinkedIn</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Rupa</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
