@@ -56,3 +56,8 @@ h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
 .skills dd { margin: 0; color: var(--muted); }
 nav ul { flex-wrap: wrap; gap: .4rem 1rem; }
 @media (max-width: 560px) { .skills { grid-template-columns: 1fr; gap: .1rem; } .skills dd { margin-bottom: .6rem; } }
+.areas { margin: 1rem 0 0; color: var(--accent); font-size: .98rem; letter-spacing: .01em; }
+h3.sub { font-size: 1.05rem; margin: 1.6rem 0 .6rem; color: var(--muted); }
+h3.sub:first-of-type { margin-top: 0; }
+.pubs { padding-left: 1.2rem; margin: 0; }
+.pubs li { margin-bottom: .6rem; }
